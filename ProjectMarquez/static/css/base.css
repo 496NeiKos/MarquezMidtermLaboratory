@@ -1,0 +1,33 @@
+body{
+    background-color: lavender;
+    padding: 0px;
+    margin: 0px;
+}
+h1{
+    color: #264b5d;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    text-align: center;
+}
+h2{
+    color: #00363a;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    text-align: center;
+}
+.image{
+    display: block;
+    margin: auto;
+    width: 40%;
+    border-radius: 50px;
+}
+
+header{
+    background-color: #00363a;
+    text-align: right;
+    padding: 20px;
+}
+a{
+    text-decoration: none;
+    color: dark-blue;
+    padding-right: 10px;
+    font-size: 26px;
+}
